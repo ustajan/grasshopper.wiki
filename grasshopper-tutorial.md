@@ -2,7 +2,7 @@ Welcome to the grasshopper wiki!
 
 <img src="https://stuff.mit.edu/~aregjan/grasshopper9.jpg" width="200" />
 
-Welcome to the grasshopper wiki!  **grasshopper** is a front-end for [Geant4](https://geant4.web.cern.ch/geant4/), which allows the user to define all the aspects of the simulation is a single Geometry Definition Markup Language (GDML) file:particles to be emitted, the materials which the particle will interact with, and the output desired.  The input file is then read by the dedicated Geant4 application (in this case: grasshopper), and a simulation is run.  This framework significantly simplifies the "learning curve" and the barrier to entry to Geant4, allowing researchers and students alike to quickly set up and run simple simulations.
+**grasshopper** is a front-end for [Geant4](https://geant4.web.cern.ch/geant4/), which allows the user to define all the aspects of the simulation is a single Geometry Definition Markup Language (GDML) file:particles to be emitted, the materials which the particle will interact with, and the output desired.  The input file is then read by the dedicated Geant4 application (in this case: grasshopper), and a simulation is run.  This framework significantly simplifies the "learning curve" and the barrier to entry to Geant4, allowing researchers and students alike to quickly set up and run simple simulations.
 
 The tutorial below will teach students at MIT to use the NSE computational facilities to run grasshopper and analyze and interpret its output.
 
