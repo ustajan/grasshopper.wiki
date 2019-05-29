@@ -6,6 +6,8 @@ Welcome to the grasshopper wiki!  **grasshopper** is a front-end for [Geant4](ht
 
 The tutorial below will teach students at MIT to use the NSE computational facilities to run grasshopper and analyze and interpret its output.
 
+**NOTE**:  the "Basic requirements" and "Settings things up" sections are only for the MIT NSE students who have accounts on nsecsluter.mit.edu.  Feel free to skip.
+
 ## Basic requirements
 * at a minimum you will need to login to nsecluster.mit.edu.  
   * From a terminal run
