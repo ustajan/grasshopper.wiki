@@ -10,6 +10,9 @@ The tutorial below will teach students at MIT to use the NSE computational facil
 
 ## Some screenshots to wet your appetite
 
+<img src="https://stuff.mit.edu/~aregjan/screenshot1.png" width="400" />
+
+Below -- a visualization of a 1 MeV neutron beam entering a water volume, undergoing thermalization.
 <img src="https://stuff.mit.edu/~aregjan/screenshot0.png" width="400" />
 
 
