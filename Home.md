@@ -12,7 +12,7 @@ The tutorial below will teach students at MIT to use the NSE computational facil
 
 A view of your workspace:
 
-<img src="https://stuff.mit.edu/~aregjan/screenshot2.png" width="1200"/>
+<img src="https://stuff.mit.edu/~aregjan/screenshot2.png" width="1800"/>
 
 Below -- a visualization of a 1 MeV neutron beam entering a water volume, undergoing thermalization.
 
