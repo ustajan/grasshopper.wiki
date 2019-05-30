@@ -8,6 +8,12 @@ The tutorial below will teach students at MIT to use the NSE computational facil
 
 **NOTE**:  the "Basic requirements" and "Settings things up" sections are only for the MIT NSE students who have accounts on nsecsluter.mit.edu.  Feel free to skip.
 
+## Some screenshots to wet your appetite
+
+<img src="https://stuff.mit.edu/~aregjan/screenshot1.png" width="200" />
+<img src="https://stuff.mit.edu/~aregjan/screenshot0.png" width="200" />
+
+
 ## Basic requirements
 (**For MIT NSE students only**)
 
