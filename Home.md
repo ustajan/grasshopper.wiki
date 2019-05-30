@@ -14,6 +14,8 @@ A view of your workspace:
 
 <img src="https://stuff.mit.edu/~aregjan/screenshot2.png" width="1800"/>
 
+[![Workspace](https://stuff.mit.edu/~aregjan/screenshot2.png)](https://stuff.mit.edu/~aregjan/screenshot2.png)
+
 Below -- a visualization of a 1 MeV neutron beam entering a water volume, undergoing thermalization.
 
 <img src="https://stuff.mit.edu/~aregjan/screenshot0.png" width="400" />
