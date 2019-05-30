@@ -10,8 +10,8 @@ The tutorial below will teach students at MIT to use the NSE computational facil
 
 ## Some screenshots to wet your appetite
 
-<img src="https://stuff.mit.edu/~aregjan/screenshot1.png" width="200" />
-<img src="https://stuff.mit.edu/~aregjan/screenshot0.png" width="200" />
+<img src="https://stuff.mit.edu/~aregjan/screenshot1.png" width="400" />
+<img src="https://stuff.mit.edu/~aregjan/screenshot0.png" width="400" />
 
 
 ## Basic requirements
