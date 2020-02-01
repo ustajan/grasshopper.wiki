@@ -11,8 +11,7 @@ Assigned 1/16/2020
 
 [Link to Spreadsheet](https://docs.google.com/spreadsheets/d/1AiRjFx5lUoRVTerrmj5G4rXUK2Z4ERbJL9ju5aDYGB8/edit?usp=sharing)
 
-[Link to Write-Up]
-(google.com)
+[Link to Write-Up](https://www.google.com)
 
 
 
