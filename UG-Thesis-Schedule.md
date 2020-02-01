@@ -20,14 +20,25 @@ Assigned 1/16/2020
 
 
 # Schedule from Thesis Prospectus:
+
 Item & Due date
+
 Documentation & February 20 
+
 Website Generation & February 29 
+
 Pre-Processing Tools & March 7 
+
 Post-Processing Tools & March 14 Automation Scripts & March 21 
+
 GDML Prep Tools & March 28
+
 Experimentation & April 4
+
 Benchmarking Empirical Results & April 10
+
 Benchmarking NIST Databases & April 15 
+
 Packaging Tools & April 25 
+
 Editing Thesis & May 7 
