@@ -62,6 +62,10 @@ Let's look inside beta_lite.gdml, to understand the general structure of the inp
  * **OUTPUT FILTERS**  This is where you define what _type_ of information you want to keep in the simulation output.  For the alpha and beta simulation, where you only care for the flux of the particles at the entrance of your detector, simply set SaveSurfaceHitTrack to 1, and everything else to 0.  For gamma spectroscopy, where you need to determine the energy deposition in the detector, set SaveEdepositedTotalEntry to 1 and everything else to 0.
  * **THE BEAM**  This is where we define the particle type we want to run.  BeamOffsetX/Y/Z define the starting point of the particle.  Beam Energy of -1 will cause the simulation to read in and sample the energy from input_spectrum.txt file, which defines the energy distribution of the particles. _ParticleNumber_ defines the actual particle!  The scheme for particle types is defined by the Particle Data Group, and include a vast set of particles and nuclei.  For us some of the most useful particles are e^-, gamma, neutrons, protons, and alphas, and their PID's are 11, 22, 2112, 2212, and 1000020040, respectively.
  * **GEOMETRIES**  This section follows the general Geant4 scheme of creating a shape/geometry (`<solids>`), filling it with materials and positioning it (`<structure>`).  For the later stage on needs to fill the solid with materials (`<volume>`) and position it (`<physvol>`).
+
+## Defining the detector (important!!)
+
+In order for your code to produce an output you need to have one or more detector volumes.  grasshopper identifies a detector as any volume whose _physical placement_ is named **det_phys#**, where  **#** is the desired detector number.  The code will parse the name and extract the detector number, which will show up in the output.  For SaveSurfateHit mode only the first detector hit by the track will be recorded.
  
 ## Test run
 The simulation described in beta_lite.gdml is that of a 1MeV electron beam traversing a 0.25mm Al absorber, and then impinging on the detector further downstream.  
