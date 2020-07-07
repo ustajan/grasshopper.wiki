@@ -108,9 +108,9 @@ There are a few documents describing the various inputs into the GDML file. Thes
 ***
 # Hacks
 
-While grasshopper tries to have a systematic way of defining geometries, run conditions, etc., over time a number of built-in "hacks" (primarily for rarely used conditions) have been introduced - as a way of keeping the gdml input as simple as possible.   Below is a comprehensive list:
+While grasshopper tries to have a systematic way of defining geometries, run conditions, etc., over time a number of built-in "hacks" (primarily for rarely used conditions) have been introduced - as a way of keeping the gdml input as simple as possible.  These are likely to go away in the next major versions of the code and be replaced with dedicated flags.   Below is a comprehensive list:
 
- * **Beam Energy**   If beam energy is set to a negative number then the code automatically reads in the input_spectrum.txt file, which describes the distribution from which the energy will be sampled.
+ * **Beam Energy**   If beam energy is set to a negative number then the code automatically reads in the input_spectrum.txt file, which describes the distribution from which the energy will be sampled.  Specifically, a value of -2 MeV (recommended) will results in an interpolative sampling based on the input from input_spectrum.txt.  -3 on the other hand will treat the entries in input_spectrum.txt as single energies, i.e. as in the case of a combination of isotopic sources.
  * **Beam Size**  If the beam size is negative then one of the following happens:
    * if(beam_size==-1):  the beam is described as a narrow fan beam.  The only way to change this is by modifying the code in PrimaryGeneratorAction.cc
    * if(beam_size==-2):  isotropic beam
