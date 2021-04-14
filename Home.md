@@ -35,11 +35,11 @@ Below -- a visualization of a 1 MeV neutron beam entering a water volume, underg
 
 Once you log in into your account on nsecluster, you need to copy over a few files, directories, and run some scripts.
  * `> cd  #this is a comment. A cd by itself drops you into your home directory` 
- * `> cp ~aregjan/.bashrc . #this is a comment. .bashrc is your configuration file`
+ * `> cp ~aregjan/.bashrc . #this is a comment. .bashrc is your configuration file. Note that this will overwrite your own .bashrc`
  * `> cp ~aregjan/.nanorc .`
  * `> cp -r ~aregjan/.nano . #these are for enabling syntax highlighting in nano, quite useful`
  * `> source .bashrc #execute the settings`
- * `> cp -r ~aregjan/git/grasshopper/exec/22.09 . #this is your work directory. Go ahead, look inside.`
+ * `> cp -r ~aregjan/github.com/grasshopper/exec/22.09 . #this is your work directory. Go ahead, look inside.`
 
 Now you are ready to run.
 
