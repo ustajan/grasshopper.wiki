@@ -114,7 +114,8 @@ While grasshopper tries to have a systematic way of defining geometries, run con
  * **Beam Size**  If the beam size is negative then one of the following happens:
    * if(beam_size==-1):  the beam is described as a narrow fan beam.  The only way to change this is by modifying the code in PrimaryGeneratorAction.cc
    * if(beam_size==-2):  isotropic beam
-   * if(beam_size<0):  i.e. any negative number other than -1 and -2 -- the beam spot size is abs(beam_size), however the output is isotropic.  Furthermore, if beam_width.txt is found, then the code reads its content (a single number) which defines the _width_ of the source. This mode of operation could be used to describe a decaying source of gas, e.g. tritium gas.  For a flat isotropic source (e.g. a typical alpha source) simply set beam_size=-(source radius).  
+   * if(beam_size==-3):  omnidirectional beam
+   * else if(beam_size<0):  i.e. any negative number other than -1, -2, or -3 -- the beam spot size is abs(beam_size), however the output is isotropic.  Furthermore, if beam_width.txt is found, then the code reads its content (a single number) which defines the _width_ of the source. This mode of operation could be used to describe a decaying source of gas, e.g. tritium gas.  For a flat isotropic source (e.g. a typical alpha source) simply set beam_size=-(source radius).  
 
 ***
 # Hands on Exercise
