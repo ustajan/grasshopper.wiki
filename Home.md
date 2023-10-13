@@ -43,7 +43,7 @@ Once you log in into your account on nsecluster, you need to copy over a few fil
 
 Now you are ready to run.  But can you analyze the output? In class we will use these two jupyter notebooks to read in the grasshopper output, histogram it, and make sense of it all.
  * Please download the following [notebook1](https://www.dropbox.com/scl/fi/hzt13g21cc1j5xe1sr7hk/grasshopper_analysis.ipynb?rlkey=u6xk9hog6p3bluvag1s09cw5b&dl=0)
- * Optional, but strongly recommended get also the following [notebook which uses PyROOT for data analysis](https://www.dropbox.com/scl/fi/llque8nnvhtpm36n14ey0/pyroot_example.ipynb?rlkey=o57nid6zth48tszmsdhhojmrf&dl=0).
+ * Optional, but strongly recommended: get also the following [notebook which uses PyROOT for data analysis](https://www.dropbox.com/scl/fi/llque8nnvhtpm36n14ey0/pyroot_example.ipynb?rlkey=o57nid6zth48tszmsdhhojmrf&dl=0).
  * Please note that for PyROOT to work you need to install it via conda: `> conda install pyroot` 
 
 ## Inside your directory structure and the GDML file
