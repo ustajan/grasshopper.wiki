@@ -24,7 +24,9 @@ Below -- a visualization of a 1 MeV neutron beam entering a water volume, underg
 
 * at a minimum you will need to login to nsecluster.mit.edu.  
   * From a terminal run
-    `ssh -Y yourusername@nsecluster.mit.edu`
+     * `ssh -Y yourusername@nsecluster.mit.edu` OR
+     *  login via [nsecluster.mit.edu/jhub/hub/login](https://nsecluster.mit.edu/jhub/hub/login)
+     *  for both you'll need an account -- as aregjan@mit.edu or ridley@mit.edu
   * the windows users can either use cygwin, PUTTY or some ssh client.  If you installed ubuntu (for Windows 10/11), we suggest that you get ssh via `sudo apt install ssh`
   * for additional (good, detailed, recommended) instructions, please see [here](https://wikis.mit.edu/confluence/display/nsecluster/Logging+in+to+the+cluster) and [here](https://wikis.mit.edu/confluence/display/nsecluster/Transferring+files+to+and+from+the+cluster).
 * you will also need to have some basic ability of working in linux environment.  [See here for a brief tutorial](https://wikis.mit.edu/confluence/display/nsecluster/Super+basic+introduction+to+the+terminal).
